@@ -7,6 +7,8 @@ duration: 12-month commitment
 popular: true
 spotsFillingFast: true
 features:
+  - No charge for your share of court reservation fees and open play during
+    off-peak hours. 🆓
   - 50% off your share of court reservation fees and open play during peak
     hours. 🏷️
   - 14-day advance court booking privileges! 📅
