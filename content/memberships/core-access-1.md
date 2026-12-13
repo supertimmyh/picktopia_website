@@ -1,8 +1,8 @@
 ---
 title: Core Access
 locationId: picktopia-richmond-hill
-price: 109.99/month + Tax
-originalPrice: 119.99/month + Tax
+price: 119.99/month + Tax
+originalPrice: ""
 duration: 12-month commitment
 popular: true
 spotsFillingFast: true
